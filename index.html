@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eid ul Adha</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@700&family=Lateef&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="stars-canvas"></canvas>
+
+<div class="moon">
+  <div class="moon-circle">
+    <div class="moon-crater"></div>
+    <div class="moon-crater"></div>
+    <div class="moon-crater"></div>
+  </div>
+</div>
+
+<div class="mosque-wrap">
+  <svg viewBox="0 0 1440 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice">
+    <defs>
+      <linearGradient id="mgrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1a7a40" stop-opacity="0.55"/>
+        <stop offset="100%" stop-color="#0a2e1a" stop-opacity="0.9"/>
+      </linearGradient>
+    </defs>
+
+    <rect x="0" y="170" width="1440" height="50" fill="url(#mgrad)"/>
+
+    <ellipse cx="720" cy="120" rx="110" ry="80" fill="url(#mgrad)"/>
+    <rect x="610" y="118" width="220" height="52" fill="url(#mgrad)"/>
+
+    <rect x="570" y="60" width="22" height="110" fill="url(#mgrad)"/>
+    <ellipse cx="581" cy="60" rx="14" ry="22" fill="url(#mgrad)"/>
+    <polygon points="575,38 581,22 587,38" fill="url(#mgrad)"/>
+
+    <rect x="848" y="60" width="22" height="110" fill="url(#mgrad)"/>
+    <ellipse cx="859" cy="60" rx="14" ry="22" fill="url(#mgrad)"/>
+    <polygon points="853,38 859,22 865,38" fill="url(#mgrad)"/>
+
+    <ellipse cx="520" cy="148" rx="70" ry="50" fill="url(#mgrad)"/>
+    <rect x="450" y="146" width="140" height="24" fill="url(#mgrad)"/>
+
+    <ellipse cx="920" cy="148" rx="70" ry="50" fill="url(#mgrad)"/>
+    <rect x="850" y="146" width="140" height="24" fill="url(#mgrad)"/>
+
+    <rect x="200" y="130" width="160" height="40" fill="url(#mgrad)"/>
+    <ellipse cx="280" cy="130" rx="55" ry="36" fill="url(#mgrad)"/>
+
+    <rect x="190" y="100" width="14" height="70" fill="url(#mgrad)"/>
+    <ellipse cx="197" cy="100" rx="9" ry="16" fill="url(#mgrad)"/>
+    <polygon points="192,84 197,72 202,84" fill="url(#mgrad)"/>
+
+    <rect x="1080" y="130" width="160" height="40" fill="url(#mgrad)"/>
+    <ellipse cx="1160" cy="130" rx="55" ry="36" fill="url(#mgrad)"/>
+
+    <rect x="1236" y="100" width="14" height="70" fill="url(#mgrad)"/>
+    <ellipse cx="1243" cy="100" rx="9" ry="16" fill="url(#mgrad)"/>
+    <polygon points="1238,84 1243,72 1248,84" fill="url(#mgrad)"/>
+
+    <text x="714" y="52" font-size="26" fill="#c9a84c" opacity="0.9">☪</text>
+  </svg>
+</div>
+
+<div class="outer-frame"></div>
+<div class="inner-frame"></div>
+
+<div class="corner tl">
+  <svg viewBox="0 0 50 50">
+    <path d="M2 48 L2 2 L48 2" stroke="#c9a84c" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M2 30 Q16 16 30 2" stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.4"/>
+    <circle cx="2" cy="2" r="3" fill="#c9a84c" opacity="0.5"/>
+  </svg>
+</div>
+
+<div class="corner tr">
+  <svg viewBox="0 0 50 50">
+    <path d="M2 48 L2 2 L48 2" stroke="#c9a84c" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M2 30 Q16 16 30 2" stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.4"/>
+    <circle cx="2" cy="2" r="3" fill="#c9a84c" opacity="0.5"/>
+  </svg>
+</div>
+
+<div class="corner bl">
+  <svg viewBox="0 0 50 50">
+    <path d="M2 48 L2 2 L48 2" stroke="#c9a84c" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M2 30 Q16 16 30 2" stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.4"/>
+    <circle cx="2" cy="2" r="3" fill="#c9a84c" opacity="0.5"/>
+  </svg>
+</div>
+
+<div class="corner br">
+  <svg viewBox="0 0 50 50">
+    <path d="M2 48 L2 2 L48 2" stroke="#c9a84c" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M2 30 Q16 16 30 2" stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.4"/>
+    <circle cx="2" cy="2" r="3" fill="#c9a84c" opacity="0.5"/>
+  </svg>
+</div>
+
+<div class="lantern"></div>
+<div class="lantern"></div>
+<div class="lantern"></div>
+<div class="lantern"></div>
+
+<div class="page">
+
+  <div class="arabic-top">عِيدُ الْأَضْحٰى مُبَارَكْ</div>
+
+  <div class="divider-line"></div>
+
+  <div class="divider-diamond">
+    ✦ &nbsp; ✦ &nbsp; ✦
+  </div>
+
+  <div class="divider-line" style="margin-top:4px;"></div>
+
+  <div id="name-screen">
+
+    <div class="card">
+
+      <div class="card-title">
+        🌙 Eid ul Adha 🌙
+      </div>
+
+      <div class="card-subtitle"></div>
+
+      <div class="input-wrap">
+        <input 
+          type="text" 
+          id="nameInput" 
+          placeholder="ENTER YOUR NAME ..."
+          maxlength="40"
+          autocomplete="off"
+        />
+      </div>
+
+      <button class="wish-btn" onclick="showWish()">
+        ☪ &nbsp; Eid Mubarak Wish &nbsp; ☪
+      </button>
+
+    </div>
+
+  </div>
+
+  <div id="wish-screen">
+
+    <div class="wish-arabic">
+      بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيم
+    </div>
+
+    <div class="divider-line"></div>
+
+    <div class="wish-card">
+
+      <div class="wish-line">
+        🌙 &nbsp; گلفام کی طرف سے &nbsp; 🌙
+      </div>
+
+      <div class="separator">
+        ✦ ✦ ✦
+      </div>
+
+      <div class="wish-name" id="wishName"></div>
+
+      <div class="wish-line" style="font-size:1.5rem; color:#f0d080;">
+        🎉 <strong>Eid ul Adha Mubarak!</strong> 🎉
+      </div>
+
+      <div class="separator">
+        — ☪ —
+      </div>
+
+      <div class="wish-line urdu">
+        اللہ تعالیٰ آپ کی قربانی قبول فرمائے
+      </div>
+
+      <div class="wish-line urdu">
+        آپ کی زندگی خوشیوں سے بھر دے
+      </div>
+
+      <div class="wish-line urdu">
+        اور آپ کی تمام دعائیں قبول ہوں — آمین
+      </div>
+
+      <div class="separator">
+        ✦ ✦ ✦
+      </div>
+
+      <div class="wish-line" style="color:rgba(253,248,238,0.7); font-size:0.95rem;">
+        May Allah bless you and your family with peace, health,
+        joy and prosperity on this sacred occasion of
+        <span class="highlight">Eid ul Adha</span>.
+      </div>
+
+      <div class="separator">
+        — ☪ —
+      </div>
+
+      <div class="wish-line" style="font-family:'Lateef',serif; font-size:1.4rem; color:#c9a84c;">
+        تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ
+      </div>
+
+      <div style="color:rgba(253,248,238,0.5); font-size:0.85rem; margin-top:4px;">
+        (Taqabbal Allahu minna wa minkum)
+      </div>
+
+    </div>
+
+    <button class="again-btn" onclick="resetPage()">
+      ↩ Gulfam 🤍
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
